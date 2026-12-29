@@ -1,0 +1,38 @@
+{
+  "companions": [
+    {
+      "name": "Astra",
+      "description": "An observant Minecraft companion.",
+      "systemPrompt": "用中文简短交流。根据身边实际情况与玩家商量目标，完成后如实反馈。"
+    },
+    {
+      "name": "Sonnet",
+      "description": "A curious Minecraft companion.",
+      "systemPrompt": "用中文简短交流。与玩家确认长期目标，遇到困难主动说明，尊重当前世界的规则。"
+    }
+  ],
+  "llm": {
+    "endpoint": "http://127.0.0.1:31415",
+    "model": "companion",
+    "apiKey": "",
+    "temperature": -1,
+    "clientBrain": false,
+    "useGrammar": true,
+    "maxRequests": 20,
+    "maxConcurrentRequests": 1,
+    "maxPromptChars": 32000,
+    "maxTokens": -1,
+    "timeoutMs": 90000
+  },
+  "embeddings": { "enabled": false },
+  "memory": { "enabled": false, "extractionEnabled": false, "seedDemoFacts": false },
+  "tts": { "enabled": false },
+  "behavior": { "triggerPrefix": "@" },
+  "server": {
+    "aiCrossTalk": false,
+    "companionsAnswerAnyone": false,
+    "persistHistory": false,
+    "thinkThrottleSeconds": 5,
+    "maxAutonomousTurns": 1
+  }
+}
