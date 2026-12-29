@@ -1,5 +1,7 @@
 # Minecraft AI Companion Bridge
 
+**26.4.1 实验分支**　[Windows 新实例安装、构建与验收说明](port/README.md)。此分支包含 LGPL 模组移植补丁。下文 1.21.11 内容仅对应原版桥接器。
+
 给个人 Minecraft Java 单人世界用的本地决策接口。Windows 上运行 [AI Companion](https://github.com/adevivo/ai-companion)，Mac 通过官方 CLI 为每个伙伴选择一次高层行动。实体、采集、战斗和寻路仍由模组的 PlayerEngine 处理。
 
 **0.1.0 · 接口预览版**　合成模组已分别打通真实 GPT-6.3 Astra 和 Cage 内 Claude Sonnet 5.5。Windows 游戏实机、双伙伴协作和跨存档恢复尚待验收。代码和自检包不包含游戏、模组、模型、账号或订阅。
